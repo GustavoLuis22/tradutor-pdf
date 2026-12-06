@@ -4,9 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="description" content="Site que traduz um pdf para o idioma escolhido">
+    <script src="js/verificacoes.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
     <title>Tradutor PDF</title>
 </head>
 <body>
+
     <header>
         <h1 style="text-align: center;">Tradutor <abbr title="Portable Document Format">PDF</abbr></h1>
     </header>
@@ -15,25 +21,10 @@
 
     <form>
 
-        <style>
-            .meu-texto {
-                position: absolute;
-                top: 10%;
-                left: 20%;
-            }
-        </style>
+        <h3>Idioma do PDF: </h3>
 
-        <style>
-            .caixa {
-                position: absolute;
-                top: 18%;
-                left: 20%;
-            }
-        </style>
+        <select id="value1" name="Idioma do PDF", class="caixa">
 
-        <h3 class="meu-texto">Idioma do PDF: </h3>
-
-        <select name="Idioma do PDF", class="caixa">
             <option value=1>Portugues</option>
             <option value=2>Ingles</option>
             <option value=3>Espanhol</option>
@@ -53,33 +44,17 @@
             <option value=14>Grego</option>
             <option value=15>Hebraico</option>
             <option value=16>Indonésio</option>
+
         </select>
 
-
-        </details>
     </form>
 
     <form>
 
-        <style>
-            .meu-texto2 {
-                position: absolute;
-                top: 10%;
-                right: 20%;
-            }
-        </style>
+        <h3>Traduzir para: </h3>
 
-        <style>
-            .caixa2 {
-                position: absolute;
-                top: 18%;
-                right: 20%;
-            }
-        </style>
+        <select id="value2" name="Idioma do PDF">
 
-        <h3 class="meu-texto2">Traduzir para: </h3>
-
-        <select name="Idioma do PDF", class="caixa2">
             <option value=1>Portugues</option>
             <option value=2>Ingles</option>
             <option value=3>Espanhol</option>
@@ -99,25 +74,54 @@
             <option value=14>Grego</option>
             <option value=15>Hebraico</option>
             <option value=16>Indonésio</option>
+
         </select>
+
     </form>
 
     <br></br>
 
-    <style>
-        .caixa3 {
-            position: absolute;
-            left: 46%;
-        }
-
-    </style>
-
     <form, style="text-align: center;">
 
         <h3> Selecionar PDF: </h3>
-        <input type="file", class="caixa3"></input>
+        <input id="doc" type="file", class="caixa3"></input>
 
     </form>
+
+
+    <form class="caixa" style="text-align: center;">
+
+        <input id="btn" type="button">Traduzir</input>
+
+        <p id="verificacao"></p>
+
+        <script>
+
+            const botao = document.querySelector("#btn");
+
+            botao.addEventListener("click", async () => {
+
+                if (idiomas_iguais() === 1) {
+                    document.getElementById("verificacao").textContent = "Selecione idiomas diferentes.";
+                }
+
+                else if (await documento_pdf() === 0){
+                    document.getElementById("verificacao").textContent = "Documento invalido/ausente.";
+                }
+
+                else {
+                    document.getElementById("verificacao").textContent = "";
+
+                }
+
+            });
+
+        </script>
+
+
+
+    </form>
+
 
 
 

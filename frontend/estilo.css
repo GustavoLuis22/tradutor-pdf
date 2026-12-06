@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+
+
+h1, h3 {
+    font-family: 'inter', sans-serif;
+    color: white
+}
+
+
+
+
+
+
+body {
+    background-color: #262626;
+}
+
