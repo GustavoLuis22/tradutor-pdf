@@ -1,22 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+
 * {
     margin: 0;
     padding: 0;
     text-decoration: none;
+    box-sizing: border-box;
 }
 
 
 
-h1, h3 {
+h1 {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 100px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 0 0 9px rgba(255, 255, 255, 0.3);
+
+
+}
+
+h3 {
     font-family: 'inter', sans-serif;
-    color: white
+    font-weight: 700;
+    color: white;
+    padding: 3rem;
+}
+
+header {
+
+    padding: 2rem;
+
 }
 
 
+.idiomas {
+
+    width: 100%;
+
+}
+
+.selecionar-pdf {
+
+    padding: 2rem;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+
+
+input[type="button"] {
+
+    font-size: 18px;
+    padding: 2rem;
+    cursor:pointer
+
+
+}
+
+input[type="file"] {
+
+    padding: 2rem;
+    border: 2px solid white;
+    border-radius: 5px;
+    background-color: transparent;
+
+
+}
+
+.esconder {
+    display: none;
+}
+
+.texto_upload {
+
+    color: rgba(255, 255, 255, 0.5);
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 10px 10px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 5rem;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 200;
+    
+
+
+}
+
+.texto_upload:hover {
+  color: rgb(255, 255, 255);
+}
+
+.selecoes_vertical {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 2rem;
+
+}
+
+.selecoes_horizontal {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+
+}
+
+
+.texto_selecao {
+
+    color: rgb(255, 255, 255);
+    padding: 1rem;
+    font-size: 30px;
+    font-weight: 400;
+    text-shadow: 0 0 9px rgba(0, 0, 0, 0.8);
+
+}
+
+.texto_selecao2 {
+
+    color: white;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    font-size: 40px;
+    text-shadow: 0 0 9px rgba(0, 0, 0, 0.8);
+
+
+
+}
+
+.traduzir {
+    text-align: center;
+    
+}
+
+.caixa_selecao {
+
+    border-radius: 5px;
+    color: #262626;
+    font-family: "JetBrains Mono", monospace;
+    padding: 1rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3)
+
+}
+
+.botao2 {
+
+    border-radius: 50px;
+    border: none;
+    color: #262626;
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
+    font-weight: 500;
+    font-family: "JetBrains Mono", monospace;
+
+}
+
+.verificacao {
+
+    color: #ffffff;
+
+}
+
+.icone_pdf {
+    height: 6%;
+    width: 6%;
+    max-width: 500px;
+    max-height: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.texto_icone {
+
+    color: #ffffff;
+    padding: 2rem;
+    text-shadow: 0 0 9px rgba(255, 255, 255, 0.8);
+
+}
+
+.icones {
+
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+
+}
 
 
 
 
 body {
     background-color: #262626;
+    font-family: "JetBrains Mono", monospace;
+    background: linear-gradient(0deg, #2d2d2d, #292929, #212121);
+
 }
 

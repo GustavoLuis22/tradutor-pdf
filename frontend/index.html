@@ -5,9 +5,6 @@
     <meta charset="UTF-8">
     <meta name="description" content="Site que traduz um pdf para o idioma escolhido">
     <script src="js/verificacoes.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="estilo.css">
     <title>Tradutor PDF</title>
 </head>
@@ -19,112 +16,153 @@
 
     <br></br>
 
-    <form>
+    <main>
 
-        <h3>Idioma do PDF: </h3>
+        <section class="idiomas">
 
-        <select id="value1" name="Idioma do PDF", class="caixa">
+                <div class="selecoes_horizontal">
 
-            <option value=1>Portugues</option>
-            <option value=2>Ingles</option>
-            <option value=3>Espanhol</option>
-            <option value=4>Francês</option>
-            <option value=5>Alemão</option>
-            <option value=6>Italiano</option>
-            <option value=7>Chinês (simplificado)</option>
-            <option value=8>Chinês (Tradicional)</option>
-            <option value=9>Coreano</option>
-            <option value=10>Russo</option>
-            <option value=11>Árabe</option>
-            <option value=12>Hindi</option>
-            <option value=13>Holandês</option>
-            <option value=14>Turco</option>
-            <option value=15>Polonês</option>
-            <option value=16>Sueco</option>
-            <option value=14>Grego</option>
-            <option value=15>Hebraico</option>
-            <option value=16>Indonésio</option>
+                        <div class="selecoes_vertical">
 
-        </select>
+                            <label for="value1" class="texto_selecao">Idioma do PDF:</label>
+                            <select id="value1" class="caixa_selecao">
 
-    </form>
+                            <option value=1>Portugues</option>
+                            <option value=2>Ingles</option>
+                            <option value=3>Espanhol</option>
+                            <option value=4>Francês</option>
+                            <option value=5>Alemão</option>
+                            <option value=6>Italiano</option>
+                            <option value=7>Chinês (simplificado)</option>
+                            <option value=8>Chinês (Tradicional)</option>
+                            <option value=9>Coreano</option>
+                            <option value=10>Russo</option>
+                            <option value=11>Árabe</option>
+                            <option value=12>Hindi</option>
+                            <option value=13>Holandês</option>
+                            <option value=14>Turco</option>
+                            <option value=15>Polonês</option>
+                            <option value=16>Sueco</option>
+                            <option value=17>Grego</option>
+                            <option value=18>Hebraico</option>
+                            <option value=19>Indonésio</option>
 
-    <form>
+                        </select>
 
-        <h3>Traduzir para: </h3>
+                        </div>
 
-        <select id="value2" name="Idioma do PDF">
+                        <div class="selecoes_vertical">
 
-            <option value=1>Portugues</option>
-            <option value=2>Ingles</option>
-            <option value=3>Espanhol</option>
-            <option value=4>Francês</option>
-            <option value=5>Alemão</option>
-            <option value=6>Italiano</option>
-            <option value=7>Chinês (simplificado)</option>
-            <option value=8>Chinês (Tradicional)</option>
-            <option value=9>Coreano</option>
-            <option value=10>Russo</option>
-            <option value=11>Árabe</option>
-            <option value=12>Hindi</option>
-            <option value=13>Holandês</option>
-            <option value=14>Turco</option>
-            <option value=15>Polonês</option>
-            <option value=16>Sueco</option>
-            <option value=14>Grego</option>
-            <option value=15>Hebraico</option>
-            <option value=16>Indonésio</option>
+                            <label for="value2" class="texto_selecao">Traduzir para: </label>
+                            <select id="value2" class="caixa_selecao">
 
-        </select>
+                                <option value=1>Portugues</option>
+                                <option value=2>Ingles</option>
+                                <option value=3>Espanhol</option>
+                                <option value=4>Francês</option>
+                                <option value=5>Alemão</option>
+                                <option value=6>Italiano</option>
+                                <option value=7>Chinês (simplificado)</option>
+                                <option value=8>Chinês (Tradicional)</option>
+                                <option value=9>Coreano</option>
+                                <option value=10>Russo</option>
+                                <option value=11>Árabe</option>
+                                <option value=12>Hindi</option>
+                                <option value=13>Holandês</option>
+                                <option value=14>Turco</option>
+                                <option value=15>Polonês</option>
+                                <option value=16>Sueco</option>
+                                <option value=17>Grego</option>
+                                <option value=18>Hebraico</option>
+                                <option value=19>Indonésio</option>
 
-    </form>
+                            </select>
 
-    <br></br>
+                        </div>
 
-    <form, style="text-align: center;">
+                </div>
 
-        <h3> Selecionar PDF: </h3>
-        <input id="doc" type="file", class="caixa3"></input>
+        </section>
 
-    </form>
-
-
-    <form class="caixa" style="text-align: center;">
-
-        <input id="btn" type="button">Traduzir</input>
-
-        <p id="verificacao"></p>
-
-        <script>
-
-            const botao = document.querySelector("#btn");
-
-            botao.addEventListener("click", async () => {
-
-                if (idiomas_iguais() === 1) {
-                    document.getElementById("verificacao").textContent = "Selecione idiomas diferentes.";
-                }
-
-                else if (await documento_pdf() === 0){
-                    document.getElementById("verificacao").textContent = "Documento invalido/ausente.";
-                }
-
-                else {
-                    document.getElementById("verificacao").textContent = "";
-
-                }
-
-            });
-
-        </script>
+        <br></br>
 
 
+        <section class="selecionar-pdf">
 
-    </form>
+            <label for="upload" class="texto_selecao2"> Selecionar PDF: </label>
+
+            <input type="file" id="upload" class="esconder"></input>
+
+            <label for="upload" class="texto_upload" id="txt_upload">Selecione um arquivo PDF aqui.</label>
+
+        </section>
+
+        <br></br>
+
+        <section class="traduzir">
+
+            <input id="btn" type="button" value="Traduzir" class="botao2"></input>
+
+            <br></br>
+
+            <p id="verificacao" class="verificacao"></p>
+
+            <br></br>
 
 
+        </section>
+
+        <section>
+
+            <div class="icones">
+
+            <img src="imagens/pdf.png" alt="pdf em png" class="icone_pdf" id="icone_pdf">
+            <label for="icone_pdf" class="texto_icone">Criado por: Gustavo Luis</label>
+
+            </div>
+
+        </section>
+
+    </main>
 
 
+    <script>
+
+        const botao = document.querySelector("#btn");
+
+        botao.addEventListener("click", async () => {
+
+            if (idiomas_iguais() === 1) {
+                document.getElementById("verificacao").textContent = "Selecione idiomas diferentes.";
+            }
+
+            else if (await documento_pdf() === 0){
+                document.getElementById("verificacao").textContent = "Documento invalido/ausente.";
+            }
+
+            else {
+                document.getElementById("verificacao").textContent = "";
+            }
+
+        });
+
+    </script>
+
+    <script>
+    
+        const input = document.getElementById("upload");
+        const txt = document.getElementById("txt_upload");
+
+        input.addEventListener("change", () => {
+            if (input.files.length > 0) {
+                const nome = input.files[0].name;
+                txt.textContent = `${nome}`;
+            }
+
+        });
+
+
+    </script>
 
 </body>
 </html>

@@ -16,7 +16,9 @@ function idiomas_iguais() {
 
 async function documento_pdf() {
 
-    const pdf = document.getElementById("doc")
+    const pdf = document.getElementById("upload")
+
+
 
     let arq = pdf.files[0];
 
