@@ -11,20 +11,25 @@
 <body>
 
     <header>
-        <h1 style="text-align: center;">Tradutor <abbr title="Portable Document Format">PDF</abbr></h1>
+        <h1 class="titulo">Tradutor <abbr title="Portable Document Format">PDF</abbr></h1>
     </header>
 
     <br></br>
 
-    <main>
+    <main class="card-pdf">
+
 
         <section class="idiomas">
+
+            
 
                 <div class="selecoes_horizontal">
 
                         <div class="selecoes_vertical">
 
-                            <label for="value1" class="texto_selecao">Idioma do PDF:</label>
+                            <div class="caixa1">
+
+                            <label for="value1" class="texto_selecao">Idioma do PDF</label>
                             <select id="value1" class="caixa_selecao">
 
                             <option value=1>Portugues</option>
@@ -51,9 +56,15 @@
 
                         </div>
 
+                        </div>
+
+                        <img src="imagens/icon.png" class="card">
+
                         <div class="selecoes_vertical">
 
-                            <label for="value2" class="texto_selecao">Traduzir para: </label>
+                            <div class="caixa2">
+
+                            <label for="value2" class="texto_selecao">Traduzir para</label>
                             <select id="value2" class="caixa_selecao">
 
                                 <option value=1>Portugues</option>
@@ -77,6 +88,8 @@
                                 <option value=19>Indonésio</option>
 
                             </select>
+
+                            </div>
 
                         </div>
 
@@ -112,7 +125,9 @@
 
         </section>
 
-        <section>
+    </main>
+
+    <section>
 
             <div class="icones">
 
@@ -121,9 +136,7 @@
 
             </div>
 
-        </section>
-
-    </main>
+    </section>
 
 
     <script>
